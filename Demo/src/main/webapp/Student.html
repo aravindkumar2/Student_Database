@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management Dashboard</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container {
+    background: #fff;
+    width: 400px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+
+  h2 {
+    color: #2d3436;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 12px;
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #74b9ff;
+    transform: scale(1.05);
+  }
+
+  .btn:active {
+    transform: scale(0.98);
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>🎓 Student Management System</h2>
+    <button class="btn" onclick="window.location.href='Registration.html'">Student Registration</button>
+    <button class="btn" onclick="window.location.href='update.html'">Update Details by ID</button>
+    <button class="btn" onclick="window.location.href='delete.html'">Delete Details by ID</button>
+    <button class="btn" onclick="window.location.href='view.html'">View Details by ID</button>
+    <button class="btn" onclick="window.location.href='display.html'">Display All Student Details</button>
+  </div>
+
+</body>
+</html>
+
+ 
